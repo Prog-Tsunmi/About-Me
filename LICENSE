@@ -1,14 +1,14 @@
-TSUNMI SOURCE AVAILABLE LICENSE v3.4 (2026)
+TSUNMI SOURCE AVAILABLE LICENSE v3.5 (2026)
 
 Copyright (c) 2026 tsunmi. All rights reserved.
 
 Effective Date: December 7th, 2026
 
 Preamble
-This Tsunmi Source Available License (the "License") is a limited open-source, source-available license. It governs the use, modification, and distribution of all software, code, and associated documentation files (collectively the "Software") created by and attributed to tsunmi. By exercising any rights to the Software, you accept and agree to be bound by the terms of this License.
+This Tsunmi Source Available License (the "License") is a limited open-source, source-available license. It governs the use, modification, and distribution of all software, code, and associated documentation files (collectively the "Software") created by and attributed to tsunmi. This License applies to all tsunmi projects unless a separate explicit notice states otherwise. By exercising any rights to the Software, you accept and agree to be bound by the terms of this License.
 
 1. Universal Application
-This License applies to every code file, script, component, and software asset created by tsunmi across all repositories, projects, and distributions, unless a separate written notice in the file header explicitly states otherwise.
+This License applies to every code file, script, component, and software asset created by tsunmi across all repositories, projects, and distributions, unless a separate written notice in the repository, file header, or project documentation explicitly states a different license.
 
 2. Definitions
 - "You" (or "Your") refers to any individual or entity exercising permissions granted by this License.
